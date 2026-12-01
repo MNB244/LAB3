@@ -1,0 +1,26 @@
+{
+  "maureth2006": {
+    "usuario": "Maureth2006",
+    "nombre": "Maureth Paola Navarro Bello",
+    "sal": "e8f48606ffcf3581159eadb1891c30b9",
+    "iteraciones": 200000,
+    "hash": "6ecbfe4b88d93f78f891c2e6b2f8f1f8ea2f800a76398456db0434771577c163",
+    "creado": "2026-11-04T16:47:26"
+  },
+  "maureth24": {
+    "usuario": "maureth24",
+    "nombre": "Maureth Navarro",
+    "sal": "9380ba59535d64ba6c6858fe912c32fd",
+    "iteraciones": 200000,
+    "hash": "32b53101f284e15192a392302c41002f49500030c84e42e0044bb7d7d8f377bd",
+    "creado": "2026-11-18T23:32:54"
+  },
+  "gaby": {
+    "usuario": "gaby",
+    "nombre": "Gabriela Ortega",
+    "sal": "2a170decd0e9766f4aa4385844dafa3d",
+    "iteraciones": 200000,
+    "hash": "02111b722dd9872ea2eecf7f3b107c46c60ceb43bf38fefdb6a0f13ec75cf54e",
+    "creado": "2026-11-19T12:00:11"
+  }
+}
